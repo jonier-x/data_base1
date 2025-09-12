@@ -15,7 +15,7 @@ CREATE TABLE useres(
 );
 
 insert into users(id_number, firstname, lastname, mobile_numbre, email, password)
-values ('456879445', 'stiven', 'pianda', '32154668', 'estiven@email', '1246879');
+values ('5026', 'jonier', 'torres', '324781726', 'jonier071@email', '12468');
 CREATE TABLE countries (
     id SERIAL PRIMARY KEY,
     name VARCHAR(100) NOT NULL,
@@ -65,5 +65,6 @@ CREATE TABLE users (
     updated_at TIMESTAMP,
     deleted_at TIMESTAMP
 );
+
 
 
