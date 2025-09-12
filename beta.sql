@@ -91,7 +91,7 @@ Table cities {
   updated_at timestamp
   deleted_at timestamp
 }
-
+-- actualizacion de tablas
 Ref: users.id_city<cities.id
 Ref: cities.id_department<departments.id
 Ref: departments.id_country<countries.id
